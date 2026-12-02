@@ -1,16 +1,32 @@
-# React + Vite
+# GreenCycle
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dashboard about blooms and pollen: weather data, crop prediction, maps and charts, plus flower games — built with React and an Express API.
 
-Currently, two official plugins are available:
+**Frontend:** React 19 + Vite + Tailwind CSS 4, React Leaflet maps, Recharts.
+**Backend:** see the [`GreenCycle-backend`](https://github.com/t4sn33m-s4h4t/GreenCycle-backend) repo (Express + Gemini AI).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What it does
 
-## React Compiler
+- **Dashboard** — bloom / pollen overview.
+- **Map** — places on a Leaflet map, with a heat layer.
+- **Filtering data** — filter the dataset by location, date and more.
+- **Graph chart** — charts of weather and bloom data over time.
+- **Crop prediction** — crop advice from weather + past data, with AI insights from the backend.
+- **Solutions** — what to do about pollen / blooms.
+- **Games** — six flower games: Bloom Matcher, Pollen Collector, Bloom Sequence, Plant Growth, Flower Match and Bloom Timeline.
+- **About / Team** — about the project and the team.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+# open http://localhost:5173
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build   # production build
+npm run preview # preview the build
+```
+
+The frontend talks to the GreenCycle backend API (see that repo for its routes and setup). There is no live demo link yet.
